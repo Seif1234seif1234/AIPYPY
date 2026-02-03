@@ -1,7 +1,7 @@
 Flask==3.1.2
 gunicorn==21.2.0
-numpy==1.26.4       # أحدث نسخة متوافقة مع Python 3.11
-pandas==2.0.3       # نسخة متوافقة مع numpy 1.26.4
+numpy==1.26.4
+pandas==2.0.3
 requests==2.31.0
-scipy==1.11.1       # متوافق مع numpy 1.26.4
+scipy==1.10.1
 matplotlib==3.8.1
